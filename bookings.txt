@@ -1,0 +1,1 @@
+Booking Ref: 60fbad6d-19bd-4f6e-9e55-d14c294503bf | Customer: nour | Flight: FL100 | Cairo -> London | 2025-05-20 09:00 - 2025-05-20 13:00 | Passengers: | - jjjjj | Passport: 123456 | DOB: 12-12-2222 | Total Price: 500.0 | Status: Confirmed | 

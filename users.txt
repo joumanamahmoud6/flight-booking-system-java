@@ -1,0 +1,7 @@
+Customer,U10,customer,customer123,Jana sami,jojo@email.com,01011223344,C10,smouha
+Agent,U11,agent,agent123,Agent,ag@agency.com,01055667788,A11
+Admin,U12,jojo,jojo2006,joumana,jou@admin.com,01099887766,AD12
+Customer,Uafbfaa32-5df9-4392-bab3-8878cdb9f973,bido,bido66,bido,bido@66,0123456,C088a0b26-9d6f-4842-98c7-fe8a5a0ed135,sn
+Agent,U1df3c270-6133-43e5-b2df-e3399334c27e,agent6,agent6,agent,agent@6,0123456,A0f3058eb-09e8-4679-a032-0b7b3417b218
+Admin,Ub066408f-bf73-4bff-9c3a-1ba4422f2028,admin,admin123,admin,ad@66,0123456,AD491a7407-9af0-4e1a-9518-63e14b60921a
+Customer,U91de1551-8349-47eb-b85b-b57338ba0645,nour,nour666,nour,nou@200,0123456,C2bcd5dbf-af8d-420d-8c40-70a7c4a7baee,smouha
